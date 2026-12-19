@@ -12,5 +12,5 @@ with output synced externally by Resilio Sync.
 | [CLEANUP_SUMMARY.md](CLEANUP_SUMMARY.md) | Historical cleanup notes |
 | [prompts/](prompts/) | Active sprint prompts; completed ones in `prompts/completed prompts/` (prefixed `done__`) |
 
-AI-guidance entry points live at the repo root: `CLAUDE.md` (Claude Code), `AGENTS.md` (Codex),
-and `.cursor/rules/` (shared rule set).
+AI guidance is for Claude Code only: `CLAUDE.md` at the repo root, with the detailed rules in
+`.claude/rules/`.

@@ -13,7 +13,7 @@
 
 ## Context
 
-- Read `CLAUDE.md`, `.cursor/rules/rules.mdc`, `.cursor/rules/agents.mdc` first (this prompt follows `rules.mdc`).
+- Read `CLAUDE.md`, `.claude/rules/rules.md`, `.claude/rules/agents.md` first (this prompt follows `rules.md`).
 - SPRINT_06C verified the full stack locally (114 unit + 22 e2e pytest + 52 Playwright tests green) and produced `deployment/deploy003.sh`, which supersedes the dead deploy002.sh. Review findings from 06C's report must be applied before running it.
 - Production: `akun@192.168.10.18` over SSH. Requires a machine with SSH access to prod (the dev VM has it).
 - `deployment/.cursor-rules` governs prod deploys: clean rebuild, no incremental updates, disk check first.

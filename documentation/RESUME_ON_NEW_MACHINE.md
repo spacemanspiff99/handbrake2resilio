@@ -46,8 +46,8 @@ docker build -f ui-frontend/Dockerfile.playwright -t h2r-playwright ui-frontend/
 
 ## Before Working
 
-- Read `CLAUDE.md` (Claude Code entry point) and `.cursor/rules/rules.mdc` +
-  `.cursor/rules/agents.mdc` (shared rule set). Codex uses `AGENTS.md`.
+- Read `CLAUDE.md` (Claude Code entry point). Claude Code also loads `.claude/rules/rules.md` and
+  `.claude/rules/agents.md` automatically.
 - Find the current sprint in `documentation/prompts/` — completed work is in
   `documentation/prompts/completed prompts/` (files prefixed `done__`).
 - Hosts: dev VM `192.168.10.39`; production `192.168.10.18` (touch production only when a
