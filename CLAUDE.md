@@ -48,9 +48,11 @@ Never run docker as sudo. If the shell predates docker-group membership, wrap co
 
 ## Model Guidance (Claude Code)
 
-- Main session (orchestration, judgment, debugging): Claude Fable 5, or Opus 4.8 as fallback.
+Use the aliases, not version numbers, so this stays current.
+
+- Main session (orchestration, judgment, debugging): `fable`, or `opus` as fallback.
 - Subagents for narrow pass/fail work (grep sweeps, link checks, single-endpoint verification):
-  Sonnet 5; Haiku 4.5 for trivial mechanical checks. Never burn an expensive model on a check a
+  `sonnet`; `haiku` for trivial mechanical checks. Never burn an expensive model on a check a
   cheap one can grade pass/fail.
 
 ## Critical Repo Facts & Traps
