@@ -3,7 +3,7 @@
 *Manual rules
 -use three personas where appropriate - front end engineer, back end engineer, full stack engineer, engineering manager, project manager and qa engineer. When creating prompts, select which ones are relevant, then in the prompt, make sure to iterate between the personas in sequence, NOT parallel as to get best expertise.
 -when editing/modifying a frontend, always use a browser simulation tool such as Playwright, never assume the frontend will work
--use cheaper subagents (Sonnet 5, Haiku 4.5, or the best model that will get it done) for narrow pass/fail work; keep the expensive model for judgment and orchestration
+-use cheaper subagents (`sonnet`, `haiku`, or the best model that will get it done) for narrow pass/fail work; keep the expensive model for judgment and orchestration
 -always have acceptance criteria on prompts/issues.
 -always recommend a llm model on prompts/subissues
 -always check the model used matches the recommendation when starting an issue

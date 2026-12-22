@@ -32,11 +32,11 @@ When a sprint is split into micro-tasks, use sub-letter suffixes: `SPRINT_07A_BA
 Tool-agnostic principle: **one expensive model for judgment, cheap models for verifiable legwork.**
 
 ### Main session (orchestration, debugging, architecture)
-- **Claude Code**: Claude Fable 5 primary; Claude Opus 4.8 fallback.
+- **Claude Code**: `fable` primary; `opus` fallback.
 - Use the expensive model only where reasoning quality changes the outcome — diagnosis, design decisions, de-conflicting requirements, long autonomous runs.
 
 ### Subagents (narrow, verifiable tasks)
-- **Claude Code**: Sonnet 5 for scoped pass/fail work (grep sweeps, link checks, single-endpoint verification, log scanning); Haiku 4.5 for trivial mechanical checks.
+- **Claude Code**: `sonnet` for scoped pass/fail work (grep sweeps, link checks, single-endpoint verification, log scanning); `haiku` for trivial mechanical checks.
 - A subagent task should have one binary exit condition. If a task needs judgment, it belongs in the main session, not a cheap subagent.
 
 ### Cost discipline
