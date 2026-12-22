@@ -1,8 +1,4 @@
----
-description: "Comprehensive project rules covering standards, development, security, and deployment"
-globs: ["**/*"]
-alwaysApply: true
----
+# Project rules
 
 *Manual rules
 -use three personas where appropriate - front end engineer, back end engineer, full stack engineer, engineering manager, project manager and qa engineer. When creating prompts, select which ones are relevant, then in the prompt, make sure to iterate between the personas in sequence, NOT parallel as to get best expertise.
@@ -17,7 +13,7 @@ alwaysApply: true
 # 🏗️ PROJECT STANDARDS & ORGANIZATION
 
 ## File and Folder Organization
-1. **No files in root directory** - everything must be in respective folders (exceptions: standard root files — README.md, CLAUDE.md, AGENTS.md, .env.example, .gitignore)
+1. **No files in root directory** - everything must be in respective folders (exceptions: standard root files — README.md, CLAUDE.md, .env.example, .gitignore)
 2. **No duplicate folders** - check existing structure before creating new folders
 3. **Follow the repo's actual layout:** `api-gateway/`, `handbrake-service/`, `ui-frontend/`, `shared/`, `deployment/`, `documentation/`, `testing/`, `data/`, `logs/`. Put tests in a subfolder next to what they test (e.g. `ui-frontend/tests/`). Do not create more than 5 unrelated files in one place — if there are more than 5 deployment scripts, they belong in `deployment/`.
 4. **Before creating folders:**
@@ -117,7 +113,7 @@ This ensures no stale containers, no cached build issues, and reproducible deplo
 5. **Git Commit & Push**: IMMEDIATELY after completing all tasks in a prompt (and renaming the file to `done__`), you MUST commit all changes and push to the remote repository on the current branch. On machines without GitHub credentials, commit locally and report the exact blocked push command in the final report.
 
 ## Prompt Content Requirements
-1. **Context**: Every prompt MUST reference the `rules.mdc` file.
+1. **Context**: Every prompt MUST reference `.claude/rules/rules.md`.
 2. **Actionable**: Tasks must be concrete, file-specific, and include code snippets where appropriate.
 3. **Verification**: Every prompt MUST include a "Verification" section with specific commands or checks.
 4. **Git Operations**: Every prompt completion implies a mandatory `git add .`, `git commit -m "[Descriptive message]"`, and `git push origin [current-branch]` (push per rule 5 above when credentials are absent).
@@ -125,7 +121,7 @@ This ensures no stale containers, no cached build issues, and reproducible deplo
 Always create prompts before executing anything - don't just execute in session for cost and memory management
 *always have acceptance criteria in prompts that demonstrate the update is working as expected
 *always do unit and end to end testing
-Always use .cursor/rules/agents.mdc to recommend the correct agent/model for a prompt - then before running the prompt, always check to make sure the right model is running
+Always use .claude/rules/agents.md to recommend the correct agent/model for a prompt - then before running the prompt, always check to make sure the right model is running
 
 
 print this at the beginning of every issue/prompt so i know you listened 💣

@@ -1,9 +1,8 @@
 # CLAUDE.md — handbrake2resilio
 
 Convert video files with HandBrakeCLI and sync output to Resilio Sync, managed via a web UI.
-This file is the Claude Code entry point. The detailed rule set shared with Cursor lives in
-`.cursor/rules/rules.mdc` and `.cursor/rules/agents.mdc` — read both before starting work.
-Codex-specific guidance is in `AGENTS.md`.
+This file is the Claude Code entry point. The detailed rules are in `.claude/rules/rules.md` and
+`.claude/rules/agents.md`, which Claude Code loads automatically.
 
 ## Architecture
 

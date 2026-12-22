@@ -1,8 +1,4 @@
----
-description: "Agent and prompt design — lifecycle, micro-tasks, model selection"
-globs: ["**/*"]
-alwaysApply: true
----
+# Agents, prompts and models
 
 ## Prompt Lifecycle & Naming
 1. **Creation**: At the start of each new sprint, create a prompt file in `documentation/prompts/` (e.g. `SPRINT_[NN][letter]_DESCRIPTION.md`) if it does not exist.
@@ -14,7 +10,7 @@ alwaysApply: true
 7. Do not run the prompt in the same conversation that created it — start a fresh chat to reduce context — unless the active sprint explicitly instructs author-then-execute in one autonomous session.
 
 ## Prompt Content
-- **Context**: Every prompt must reference the project rules (`.cursor/rules/rules.mdc`).
+- **Context**: Every prompt must reference the project rules (`.claude/rules/rules.md`).
 - **Actionable**: Tasks must be concrete, file-specific, with code snippets where appropriate.
 - **Verification**: Every prompt must include a "Verification" section with specific commands or checks.
 - After completing a project or prompt, use 💥 emoji.
