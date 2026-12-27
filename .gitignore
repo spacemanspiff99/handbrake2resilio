@@ -208,3 +208,19 @@ build/
 ui-frontend/build/
 ui-frontend/playwright-report/
 ui-frontend/test-results/
+
+# Secrets: never commit real values (shared block from vibecoding)
+.env
+.env.*
+!.env*.example
+!.env*.template
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+client_secret*.json
+.claude/settings.local.json
+
+# Shared Claude Code settings, deny rules included
+!.claude/settings.json
